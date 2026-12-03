@@ -1,0 +1,33 @@
+.not-found {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 0;
+}
+
+.not-found-content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.not-found-title {
+  font-family: var(--display);
+  font-size: clamp(6rem, 20vw, 12rem);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+
+.not-found-subtitle {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-family: var(--display);
+  margin-bottom: 1rem;
+}
+
+.not-found-text {
+  color: var(--muted);
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
